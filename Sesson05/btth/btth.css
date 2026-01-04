@@ -1,0 +1,40 @@
+.header{ 
+
+}
+.header h1{
+
+}
+.main{
+
+}
+.main h2{
+    color: rgb(9, 101, 166);
+}
+div{ 
+                background-color: rgb(50, 140, 237);
+            }
+            .title{
+                color: white;
+                text-align: center;
+            }
+            .font-size{
+                font-size: 20px;
+                font-family: 'Times New Roman', Times, serif;
+            }
+            .mm{ 
+                color: rgb(7, 109, 173);
+                font-size: 20px;
+                font-family: 'Times New Roman', Times, serif;
+            }
+            li:hover{
+                cursor: pointer;
+                color: rgb(25, 150, 227);
+            }
+            .ml{
+                color: red;
+                font-size: 20px;
+                font-family: 'Times New Roman', Times, serif;
+            }
+            ul{
+                list-style: none;
+            }
